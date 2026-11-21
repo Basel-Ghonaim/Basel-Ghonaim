@@ -12,7 +12,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-basel--ghonaim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basel-ghonaim)
 [![Gmail](https://img.shields.io/badge/Gmail-baselghonaim%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baselghonaim@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-basel__ghonaim-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/basel_ghonaim)
 
 </div>
 
